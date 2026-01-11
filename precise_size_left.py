@@ -1,17 +1,16 @@
 import os
 import subprocess
 
-# High Quality configuration for 4.9MB target
-# Resolution: 521x824 (Original)
+# High Quality configuration for LEFT SIDE (4.9MB target)
+# Resolution: 521x824
 # Strategy: Skip every 2nd frame to allow MUCH lower lossy (400 vs 2000)
-# Result: 4.89 MB (Significantly less noise)
 
 INPUT_GIF = "1_output_33fps.gif"
-OUTPUT_GIF = "precise_4_9mb_high_quality.gif"
+OUTPUT_GIF = "precise_left_4_9mb.gif"
 
 def compress_precise():
-    print(f"Applying High Quality compression to reach ~4.9MB target...")
-    print(f"Strategy: Dropping half the frames to reduce compression artifacts.")
+    print(f"Applying High Quality compression for LEFT SIDE...")
+    print(f"Target: ~4.9MB, Resolution: 521x824")
     
     total_frames = 133
     # Explicitly list frames to keep (every 2nd frame)
